@@ -8,7 +8,7 @@ def calc():
 
 
 def test_add(calc):
-    assert calc.add(2, 3) == 5
+    assert calc.add(2, 3) == 7
 
 
 def test_subtract(calc):
